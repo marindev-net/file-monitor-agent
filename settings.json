@@ -1,0 +1,12 @@
+
+{
+  "monitor_directory": "/home/ubuntu/monitored_files",
+  "recipient_email": "jc@b1it.com",
+  "check_interval_seconds": 15,
+  "sender_email": "your-gmail@gmail.com",
+  "sender_password": "your-app-specific-password",
+  "smtp_server": "smtp.gmail.com",
+  "smtp_port": 587,
+  "log_file": "file_monitor.log",
+  "processed_files_log": "processed_files.json"
+}
